@@ -29,6 +29,8 @@ Paid Pro (auto-fix: cue splitting, duration extension, gap adjustment,
 diff report, multilingual profiles, delivery checklist) is available
 separately — see the Gumroad listing.
 
+**[Get Subtitle Accessibility QA Pro on Gumroad ($19)](https://fwanyo.gumroad.com/l/mlxnxr)**
+
 ---
 
 ## 한국어
