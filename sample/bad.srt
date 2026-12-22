@@ -1,0 +1,37 @@
+1
+00:00:01,000 --> 00:00:03,000
+We need to leave right now.
+
+2
+00:00:03,050 --> 00:00:03,600
+This line is far too fast to read comfortably at all.
+
+3
+00:00:04,000 --> 00:00:08,000
+This single line is much longer than forty-two characters for sure.
+
+4
+00:00:08,500 --> 00:00:11,000
+First line here.
+Second line here.
+Third line should not exist.
+
+5
+00:00:11,500 --> 00:00:13,500
+(music playing)
+
+6
+00:00:13,000 --> 00:00:15,000
+- Where are you going?
+- I am going home now.
+
+7
+00:00:15,500 --> 00:00:17,500
+[door slams
+
+8
+00:00:18,000 --> 00:00:20,000
+
+9
+00:00:21,000 --> 00:00:29,500
+A very long pause.
